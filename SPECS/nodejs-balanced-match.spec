@@ -9,7 +9,7 @@
 
 Name:		%{?scl_prefix}nodejs-balanced-match
 Version:    0.4.2
-Release:    1%{?dist}
+Release:    2%{?dist}
 Summary:	Match balanced character pairs, like "{" and "}"
 
 License:	MIT
@@ -59,6 +59,9 @@ make test
 %{nodejs_sitelib}/%{packagename}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.4.2-2
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Wed Sep 07 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.4.2-1
 - Updated with script to latest version
 
